@@ -1,0 +1,157 @@
+{
+  "sessions": [
+    {
+      "id": "A1",
+      "station": "museum",
+      "open": "2026-11-27T09:00:00+08:00",
+      "close": "2026-11-27T09:30:00+08:00",
+      "room_limit": 4,
+      "min_age": 11
+    },
+    {
+      "id": "B1",
+      "station": "factory",
+      "open": "2026-11-27T09:45:00+08:00",
+      "close": "2026-11-27T10:20:00+08:00",
+      "room_limit": 4,
+      "min_age": 12
+    },
+    {
+      "id": "B2",
+      "station": "annex",
+      "open": "2026-11-27T10:05:00+08:00",
+      "close": "2026-11-27T10:40:00+08:00",
+      "room_limit": 3,
+      "min_age": 12
+    }
+  ],
+  "route": [
+    {
+      "first": "A1",
+      "then": "B1",
+      "walking_minutes": 10
+    },
+    {
+      "first": "A1",
+      "then": "B2",
+      "walking_minutes": 25
+    }
+  ],
+  "children": [
+    {
+      "student": "S1",
+      "school": "shore",
+      "age": 13,
+      "group": "g1",
+      "stations": [
+        "museum",
+        "factory",
+        "annex"
+      ],
+      "guardian": "P1"
+    },
+    {
+      "student": "S2",
+      "school": "shore",
+      "age": 13,
+      "group": "g1",
+      "stations": [
+        "museum",
+        "factory",
+        "annex"
+      ],
+      "guardian": "P2"
+    },
+    {
+      "student": "S3",
+      "school": "shore",
+      "age": 12,
+      "group": "g2",
+      "stations": [
+        "museum",
+        "factory"
+      ],
+      "guardian": "P3"
+    },
+    {
+      "student": "S4",
+      "school": "shore",
+      "age": 12,
+      "group": "g2",
+      "stations": [
+        "museum",
+        "factory",
+        "annex"
+      ],
+      "guardian": "P4"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "TR1",
+      "group": "g1",
+      "limit": 2,
+      "stations": [
+        "museum",
+        "factory",
+        "annex"
+      ],
+      "from": "2026-11-27T08:50:00+08:00",
+      "to": "2026-11-27T11:00:00+08:00"
+    },
+    {
+      "id": "TR2",
+      "group": "g2",
+      "limit": 2,
+      "stations": [
+        "museum",
+        "factory"
+      ],
+      "from": "2026-11-27T08:50:00+08:00",
+      "to": "2026-11-27T10:25:00+08:00"
+    },
+    {
+      "id": "TR3",
+      "group": "g2",
+      "limit": 1,
+      "stations": [
+        "annex"
+      ],
+      "from": "2026-11-27T10:00:00+08:00",
+      "to": "2026-11-27T11:00:00+08:00"
+    }
+  ],
+  "closures": [
+    {
+      "session": "B1",
+      "at": "2026-11-27T09:43:00+08:00"
+    }
+  ],
+  "observations": [
+    {
+      "student": "S1",
+      "move": "guardian_release",
+      "station": "museum",
+      "guardian": "P1",
+      "actor": "TR1",
+      "at": "2026-11-27T09:31:00+08:00"
+    },
+    {
+      "student": "S2",
+      "move": "handover_out",
+      "station": "museum",
+      "handover": "H2",
+      "attendant": "TR1",
+      "at": "2026-11-27T09:34:00+08:00"
+    },
+    {
+      "student": "S2",
+      "move": "handover_in",
+      "station": "factory",
+      "handover": "H2",
+      "actor": "TR1",
+      "at": "2026-11-27T09:46:00+08:00",
+      "reported_at": "2026-11-27T10:11:00+08:00"
+    }
+  ]
+}
